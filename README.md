@@ -8,7 +8,7 @@ An end-to-end data analytics project analyzing **50,500+ e-commerce transactions
 ---
 
 ## 🛠️ Tech Stack & Tools
-* **Data Cleaning & Outlier Detection:** Python (`Pandas`, `NumPy`)
+* **Data Cleaning & Outlier Detection:** Python (Pandas, NumPy)
 * **Database & Business Querying:** MySQL (`CTEs`, `Aggregations`, `GROUP BY`)
 * **Data Visualization & Reporting:** Power BI Desktop (`DAX`, `Interactive Slicers`)
 
